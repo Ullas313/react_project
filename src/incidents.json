@@ -1,0 +1,20 @@
+[
+  {
+    "id": "INC001",
+    "priority": "High",
+    "severity": "Critical",
+    "status": "Open"
+  },
+  {
+    "id": "INC002",
+    "priority": "Medium",
+    "severity": "Major",
+    "status": "In Progress"
+  },
+  {
+    "id": "INC003",
+    "priority": "Low",
+    "severity": "Minor",
+    "status": "Closed"
+  }
+]
